@@ -1,0 +1,69 @@
+.header {
+  width: 30px;
+  height: 30px;
+  margin: 5px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: lightblue;
+  color: black;
+  border: 1px solid lightcyan;
+  border-radius: 4px;
+}
+
+div {
+  margin-bottom: 2.5px;
+  margin-top: 2.5px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  text-align: center;
+}
+
+.seat {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  margin: 5px;
+  background-color: green;
+  color: white;
+  border: 1px solid lightgreen;
+  text-align: center;
+  line-height: 30px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.seat:hover {
+  background-color: darkgreen;
+  color: white;
+  transform: scale(1.1);
+  border: 1px solid darkgreen;
+}
+
+.seatChoosen {
+  background-color: lightcoral;
+  color: white;
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  text-align: center;
+  line-height: 30px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.seatChoosen:hover {
+  background-color: red;
+  color: white;
+  transform: scale(1.1);
+}
